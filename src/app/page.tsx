@@ -22,10 +22,6 @@ export const metadata = {
 };
 
 export default function Home() {
-  // Resolve preview modules synchronously for instant validation and omit them from production.
-  const previews = process.env.NODE_ENV === "development" ?
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    (require("./home-previews") as typeof import("./home-previews")) : null;
   return (
     <>
       <div className={heroStyles.edge}><HomeHero /></div>
@@ -34,21 +30,15 @@ export default function Home() {
       <HomeServiceRibbons />
       <HomeFeatures />
       <HomePartners />
-      {previews ? <previews.HomeServices /> : (
-        <ServicesListing actionLabel="More Services" actionHref="/services" showServiceIcons={false} />
-      )}
-      {previews ? <previews.HomePortfolio /> : (
-        <ServiceWork id="home-portfolio" headingId="portfolio-title" title="Portfolio"
-          description="Explore three sample web design concepts."
-          projects={webProjectExamples} />
-      )}
+      <ServicesListing actionLabel="More Services" actionHref="/services" showServiceIcons={false} />
+      <ServiceWork id="home-portfolio" headingId="portfolio-title" title="Portfolio"
+        description="Explore three sample web design concepts."
+        projects={webProjectExamples} />
       <HomeExperience />
       <HomeTestimonials />
-      {previews ? <previews.HomePricing /> : (
-        <ServiceConsultation id="home-pricing" title="Pricing"
-          description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
-          href="#contact-full-name" />
-      )}
+      <ServiceConsultation id="home-pricing" title="Pricing"
+        description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
+        href="#contact-full-name" />
       <HomeProcess />
       <HomeAwardsFaq />
       <ContactSection heading="h2" compact />

@@ -3,14 +3,6 @@ import HomeTeamMotion from "./home-team-motion";
 import styles from "./home-team.module.css";
 import { teamPortraits, portraitCrops } from "./team-preview";
 
-const members = [
-  { name: "Maya Chen", role: "Design Lead" },
-  { name: "Elliot Reed", role: "Web Developer" },
-  { name: "Nina Patel", role: "Search Strategist" },
-  { name: "Sam Rivera", role: "Brand Designer" },
-];
-
-const isPreview = process.env.NODE_ENV === "development";
 const disciplines = [
   { name: "Web design", role: "Layout and user experience" },
   { name: "Web development", role: "Responsive sites and implementation" },
@@ -48,7 +40,7 @@ export default function HomeTeam() {
               );
             })}
           </h2>
-          <p className={styles.note}>{isPreview ? "Review preview · Fictional profiles" : "Vouge disciplines · Illustrative portraits"}</p>
+          <p className={styles.note}>Vouge disciplines · Illustrative portraits</p>
         </header>
         <ul
           className={`${styles.grid} grid grid-cols-1 min-[768px]:grid-cols-2 min-[1200px]:grid-cols-4`}
@@ -56,7 +48,7 @@ export default function HomeTeam() {
           style={{ "--portrait-sheet": teamPortraits } as CSSProperties}
           data-team-grid
         >
-          {(isPreview ? members : disciplines).map(({ name, role }, index) => (
+          {disciplines.map(({ name, role }, index) => (
             <li key={name} className={styles.entry}>
               <article className={styles.card} tabIndex={0} data-team-card aria-labelledby={`home-team-card-${index}`}>
                 <div

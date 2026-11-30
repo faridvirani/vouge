@@ -49,10 +49,10 @@ const steps = [
 ] as const;
 
 const results = [
-  ["people", "Lead Generation", "+320%", "Qualified inquiries"],
-  ["trend", "Website Traffic", "+185%", "Visits by channel"],
-  ["cursor", "Engagement", "+278%", "Meaningful interactions"],
-  ["coins", "ROI", "3.8×", "Return on investment"],
+  ["people", "Lead Generation", "Qualified inquiries"],
+  ["trend", "Website Traffic", "Visits by channel"],
+  ["cursor", "Engagement", "Meaningful interactions"],
+  ["coins", "ROI", "Return on investment"],
 ] as const;
 
 const reasons = [
@@ -79,8 +79,6 @@ function StrategyLink() {
 }
 
 export default function DigitalMarketingPage() {
-  const showExamples = process.env.NODE_ENV === "development";
-
   return (
     <>
       <div className={`${detail.page} ${styles.page}`}>
@@ -117,15 +115,14 @@ export default function DigitalMarketingPage() {
         <section className={styles.results} aria-labelledby="marketing-results">
           <div>
             <SectionTitle id="marketing-results" label="Results">What We Measure</SectionTitle>
-            <p>{showExamples ? "Illustrative figures for internal review." : "We agree on what to measure before your campaign launches."}</p>
+            <p>We agree on what to measure before your campaign launches.</p>
           </div>
           <ul className={styles.measurements} role="list">
-            {results.map(([icon, heading, value, description]) => (
+            {results.map(([icon, heading, description]) => (
               <li key={heading}>
                 <Icon name={icon} />
-                {showExamples && <strong>{value}</strong>}
                 <h3>{heading}</h3>
-                {!showExamples && <p>{description}</p>}
+                <p>{description}</p>
               </li>
             ))}
           </ul>

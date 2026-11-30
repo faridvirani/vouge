@@ -4,9 +4,7 @@ import styles from "./home-features.module.css";
 import { services } from "./site";
 
 const title = "Why should you choose Vouge Web Design?";
-const isPreview = process.env.NODE_ENV === "development";
-const proofCount = isPreview ? 125 : services.length;
-const proofLabel = isPreview ? "Sample client profiles" : "Service disciplines";
+const proofCount = services.length;
 const words = title.split(" ");
 
 export default function HomeFeatures() {
@@ -62,21 +60,14 @@ export default function HomeFeatures() {
           </article>
 
           <article className={`${styles.tile} ${styles.proof} min-[768px]:col-start-2 min-[768px]:row-start-2`} data-features-reveal>
-            <h3><span className="sr-only">{proofCount} </span>{proofLabel}</h3>
+            <h3><span className="sr-only">{proofCount} </span>Service disciplines</h3>
             <div className={styles.counter} aria-hidden="true">
               <span>{Array.from({ length: 5 }, (_, index) => {
                 const count = Math.ceil(proofCount * (index + 1) / 5);
-                return <span key={count}>{String(count).padStart(2, "0")}{isPreview && "+"}</span>;
+                return <span key={count}>{String(count).padStart(2, "0")}</span>;
               })}</span>
             </div>
-            <p>{isPreview ? "Illustrative count and portraits for review" : services.map(({ label }) => label).join(" · ")}</p>
-            {isPreview && (
-              <div className={styles.avatars} aria-hidden="true">
-                {[0, 1, 2, 3].map((index) => (
-                  <span key={index} style={{ "--delay": `${index * 100}ms`, "--portrait-position": `${index * 100 / 3}%` } as CSSProperties} />
-                ))}
-              </div>
-            )}
+            <p>{services.map(({ label }) => label).join(" · ")}</p>
           </article>
 
           <article className={`${styles.tile} ${styles.results} min-[768px]:col-span-2 min-[768px]:row-start-3 min-[1200px]:col-span-1 min-[1200px]:col-start-3 min-[1200px]:row-span-2 min-[1200px]:row-start-1`}>

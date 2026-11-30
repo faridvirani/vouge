@@ -37,30 +37,6 @@ export default function HomeAbout({ standalone = false }: { standalone?: boolean
             reflects your business, makes it easier for customers to find you
             and gives them a clear next step.
           </p>
-          {!standalone && process.env.NODE_ENV === "development" && (
-            <div
-              className={styles.proof}
-              data-review-proof
-              style={{ "--portrait-sheet": teamPortraits } as CSSProperties}
-            >
-              <div className={styles.proofArtwork} aria-hidden="true">
-                {portraitCrops.map((crop) => (
-                  <span key={crop} className={styles.avatar} style={{ backgroundPosition: crop }} />
-                ))}
-                {[false, true].map((mirrored) => (
-                  <span key={String(mirrored)} className={styles.laurel} data-mirrored={mirrored}>
-                    {Array.from({ length: 7 }, (_, leaf) => (
-                      <i key={leaf} style={{ "--leaf": leaf } as CSSProperties} />
-                    ))}
-                  </span>
-                ))}
-              </div>
-              <div>
-                <p className={styles.rating}><span aria-hidden="true">★★★★★</span> 4.9 / 5</p>
-                <p className={styles.caption}>Sample rating and portraits · review only</p>
-              </div>
-            </div>
-          )}
         </div>
         <div>
           <h3 className={styles.columnTitle}>Our Values</h3>
