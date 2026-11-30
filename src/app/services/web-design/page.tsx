@@ -1,4 +1,4 @@
-import ServiceWork from "../service-work";
+import ServiceWork, { webProjectExamples } from "../service-work";
 import ServiceOfferings, { OfferingIcon } from "../service-offerings";
 import HomeAwardsFaq from "../../home-awards-faq";
 import ContactSection from "../../contact/contact-section";
@@ -54,12 +54,6 @@ const reasons = [
   "Support after launch",
 ];
 
-const projectExamples = [
-  ["commerce", "E-commerce Website"],
-  ["corporate", "Corporate Website"],
-  ["saas", "SaaS Web Application"],
-] as const;
-
 const questions = [
   ["How long does it take to build a website?", "Timing depends on the scope, content readiness and feedback. We discuss a target launch date and milestones during planning."],
   ["Can you redesign my existing website?", "Yes. We start by reviewing your current site, what you want to keep and where visitors need a better experience."],
@@ -96,7 +90,7 @@ export default function WebDesignPage() {
 
       <ServiceWork id="recent-work" headingId="web-work" title="Web Project Examples"
         description="Three sample concepts for different business needs."
-        projects={projectExamples.map(([file, title]) => ({ src: `${art}/${file}.webp`, title }))} />
+        projects={webProjectExamples} />
 
       <ServiceReasons id="web-reasons" title="Web Solutions That Deliver Real Value" reasons={reasons}
         description="We work with you from planning and design through launch, with time to review decisions and prepare your team to manage the site."

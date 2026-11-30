@@ -2,6 +2,12 @@ import Image from "next/image";
 import { SectionTitle } from "./service-detail";
 import styles from "./service-work.module.css";
 
+export const webProjectExamples = [
+  { src: "/service-web/commerce.webp", title: "E-commerce Website" },
+  { src: "/service-web/corporate.webp", title: "Corporate Website" },
+  { src: "/service-web/saas.webp", title: "SaaS Web Application" },
+];
+
 export default function ServiceWork({ id, headingId, title, description, projects }: {
   id: string;
   headingId: string;

@@ -41,11 +41,12 @@ const vougeServices: ServiceCard[] = services.filter(({ id }) => id !== "web-dev
   icon: serviceIcons[id],
 }));
 
-export default function ServicesListing({ preview, intro: pageIntro, actionLabel, actionHref }: {
+export default function ServicesListing({ preview, intro: pageIntro, actionLabel, actionHref, showServiceIcons = true }: {
   preview?: { intro: StaticImageData; cards: ServiceCard[] };
   intro?: StaticImageData;
   actionLabel?: string;
   actionHref?: string;
+  showServiceIcons?: boolean;
 }) {
   const cards = preview?.cards ?? vougeServices;
   const introImage = preview?.intro ?? pageIntro;
@@ -81,7 +82,7 @@ export default function ServicesListing({ preview, intro: pageIntro, actionLabel
               </ul>
               <div className={styles.ornament} aria-hidden="true">
                 <span className={styles.sparkle} />
-                <span className={styles.icon}>{icon ? <Image src={icon} alt="" width={50} height={50} /> : <span className={styles.sparkle} />}</span>
+                <span className={styles.icon}>{icon && showServiceIcons ? <Image src={icon} alt="" width={50} height={50} /> : <span className={styles.sparkle} />}</span>
                 <span className={styles.sparkle} />
               </div>
               <Link className={styles.card} href={href} aria-label={title}>
