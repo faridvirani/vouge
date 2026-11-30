@@ -12,7 +12,7 @@ import HomeServiceRibbons from "./home-service-ribbons";
 import HomeTeam from "./home-team";
 import HomeTestimonials from "./home-testimonials";
 import ServicesListing from "./services-preview/services-listing";
-import { ServiceConsultation } from "./services/service-sections";
+import HomePricing from "./pricing-preview/home-pricing";
 import ServiceWork, { webProjectExamples } from "./services/service-work";
 import { pageMetadata, siteName } from "./site";
 
@@ -36,9 +36,7 @@ export default function Home() {
         projects={webProjectExamples} />
       <HomeExperience />
       <HomeTestimonials />
-      <ServiceConsultation id="home-pricing" title="Pricing"
-        description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
-        href="#contact-full-name" />
+      <HomePricing />
       <HomeProcess />
       <HomeAwardsFaq />
       <ContactSection heading="h2" compact />

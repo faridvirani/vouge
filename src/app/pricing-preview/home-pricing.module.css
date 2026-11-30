@@ -130,9 +130,10 @@
   min-height: 44px;
   justify-content: center;
   align-items: center;
+  gap: 10px;
   border-radius: 8px;
-  background: #241610;
-  color: #fff;
+  background: #ff4800;
+  color: #1c100b;
   font-weight: 600;
 }
 

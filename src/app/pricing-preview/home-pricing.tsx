@@ -1,8 +1,6 @@
 import Image from "next/image";
 import styles from "./home-pricing.module.css";
-import previewOne from "./preview-1.webp";
-import previewTwo from "./preview-2.webp";
-import previewThree from "./preview-3.webp";
+import { webProjectExamples } from "../services/service-work";
 
 const plans = [
   {
@@ -37,8 +35,8 @@ export default function HomePricing() {
         <div className={styles.gallery} aria-hidden="true">
           <div className={styles.window}>
             <div className={styles.track} data-pricing-track>
-              {[previewThree, previewOne, previewTwo, previewThree].map((preview, index) => (
-                <Image key={index} src={preview} alt="" sizes="(min-width: 900px) 34vw, 90vw" />
+              {[webProjectExamples[2], ...webProjectExamples].map(({ src }, index) => (
+                <Image key={index} src={src} alt="" width={700} height={490} sizes="(min-width: 900px) 34vw, 90vw" />
               ))}
             </div>
           </div>
@@ -52,8 +50,8 @@ export default function HomePricing() {
               <ul className={styles.features} role="list">
                 {features.map((feature) => <li key={feature}>{feature}</li>)}
               </ul>
-              <a className={styles.cta} href="#contact-heading" aria-label={`Get started with the ${name} Plan`}>
-                Get started
+              <a className={styles.cta} href="#contact-full-name" aria-label={`Get started with the ${name} Plan`}>
+                Get started <span aria-hidden="true">→</span>
               </a>
             </article>
           ))}
