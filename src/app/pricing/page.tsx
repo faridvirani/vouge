@@ -7,12 +7,7 @@ import { pageMetadata } from "../site";
 
 export const metadata = pageMetadata("Pricing", "/pricing", "Pricing at Vouge Web Design.");
 
-export default async function PricingPage() {
-  // Keep sample prices and reference gallery artwork out of production builds.
-  const HomePricing = process.env.NODE_ENV === "development"
-    ? (await import("../pricing-preview/home-pricing")).default
-    : null;
-
+export default function PricingPage() {
   return (
     <>
       <section className={hero.hero} aria-labelledby="pricing-page-heading">
@@ -28,11 +23,9 @@ export default async function PricingPage() {
           </nav>
         </div>
       </section>
-      {HomePricing ? <HomePricing /> : (
-        <ServiceConsultation id="pricing-quote" title="Custom project pricing"
-          description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
-          href="#contact-full-name" />
-      )}
+      <ServiceConsultation id="pricing-quote" title="Custom project pricing"
+        description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
+        href="#contact-full-name" />
       <ContactSection heading="h2" compact />
     </>
   );
