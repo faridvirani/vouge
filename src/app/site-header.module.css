@@ -375,6 +375,8 @@
   grid-column: 3;
   border-color: #ead8ce;
   background: #fff;
+  /* The fixed drawer and backdrop need the viewport as their containing block. */
+  backdrop-filter: none;
 }
 
 .homeHeader .cta {
