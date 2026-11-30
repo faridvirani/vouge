@@ -1,0 +1,54 @@
+@media (prefers-reduced-motion: no-preference) {
+  .hero .portrait img {
+    animation: portrait-arrive 1000ms cubic-bezier(.2, .7, .2, 1) both;
+  }
+
+  .hero .heading {
+    animation: heading-arrive 700ms 100ms cubic-bezier(.2, .7, .2, 1) both;
+  }
+}
+
+.brandMark {
+  position: absolute;
+  z-index: 1;
+  right: clamp(20px, 5vw, 72px);
+  bottom: clamp(20px, 5vw, 64px);
+  display: grid;
+  width: clamp(56px, 6vw, 84px);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 12%);
+  backdrop-filter: blur(10px);
+}
+
+.brandMark img {
+  width: 72%;
+  height: 72%;
+  object-fit: contain;
+}
+
+@keyframes portrait-arrive {
+  from {
+    opacity: .55;
+    scale: 1.04;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes heading-arrive {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}

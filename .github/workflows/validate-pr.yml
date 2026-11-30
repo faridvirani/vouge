@@ -1,0 +1,71 @@
+name: Validate pull request
+
+on:
+  pull_request:
+    branches: [dev, stage, main]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  promotion-policy:
+    name: Promotion policy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check PR source and target
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.ref }}
+          PR_HEAD: ${{ github.event.pull_request.head.ref }}
+          PR_HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          PR_BASE_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import os
+          base, head = os.environ['PR_BASE'], os.environ['PR_HEAD']
+          same_repo = os.environ['PR_HEAD_REPO'] == os.environ['PR_BASE_REPO']
+          allowed = (
+              (base == 'dev' and head not in {'main', 'stage'})
+              or (base == 'stage' and head == 'dev' and same_repo)
+              or (base == 'main' and head == 'stage' and same_repo)
+          )
+          if not allowed:
+              raise SystemExit('Use feature -> dev, dev -> stage, or stage -> main. Promotion branches must belong to this repository.')
+          print('PR promotion path is valid.')
+          PY
+
+  build:
+    name: Typecheck and build
+    needs: promotion-policy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Test agent rules
+        run: |
+          compgen -G 'tools/agent/test_*.py' >/dev/null
+          python3 -B -m unittest discover -s tools/agent -p 'test_*.py' -v
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Lint
+        run: npm run lint
+      - name: Generate Next.js route types
+        run: ./node_modules/.bin/next typegen
+      - name: Typecheck
+        run: ./node_modules/.bin/tsc --noEmit --incremental false
+      - name: Build
+        run: npm run build

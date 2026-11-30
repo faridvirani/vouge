@@ -1,0 +1,110 @@
+.section {
+  margin-block-start: var(--section-space, 48px);
+  padding: clamp(32px, 4vw, 48px) 24px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 8% -20%, #b51504, transparent 35%),
+    radial-gradient(ellipse at 30% 220%, #f22d08, transparent 48%),
+    radial-gradient(ellipse at 111% 0%, #e94713, transparent 32%), #140b0e;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: clamp(24px, 3vw, 42px);
+  width: min(100%, 1320px);
+  margin-inline: auto;
+}
+
+.section .inner h2 {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.06;
+  letter-spacing: -.05em;
+}
+
+.section .inner p {
+  color: #fff0eb;
+}
+
+.section .steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li { position: relative; }
+.steps h3 { margin: 0; }
+.section .steps p { margin: 5px 0 0; font-size: .875rem; }
+
+.number {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 12px;
+  place-items: center;
+  border: 1px solid #ff642e;
+  border-radius: 50%;
+  background: transparent;
+  color: #ff986e;
+  cursor: pointer;
+  font-size: .875rem;
+  font-weight: 750;
+}
+
+.number[aria-pressed="true"] {
+  color: #1b0d09;
+  background: #ff642e;
+}
+
+.wave {
+  display: none;
+  position: absolute;
+  inset: 18px 0 auto 48px;
+  border-top: 3px dashed #ff925e;
+  opacity: 0;
+  filter: drop-shadow(0 0 4px #ff642e);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .steps li:hover .number {
+    color: #1b0d09;
+    background: #ff642e;
+    box-shadow: 0 0 18px #ff642e55;
+  }
+
+  .steps li:hover h3 { color: #ffab8d; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .number { transition: scale 220ms ease, background-color 220ms ease, color 220ms ease, box-shadow 220ms ease; }
+    .steps h3 { transition: color 220ms ease; }
+    .steps li:hover .number { scale: 1.1; }
+  }
+}
+
+@media (min-width: 761px) {
+  .wave { display: block; }
+
+  .steps li:not(:last-child)::after {
+    position: absolute;
+    inset: 19px 0 auto 48px;
+    border-top: 1px dashed #db9383;
+    content: "";
+  }
+}
+
+@media (max-width: 980px) {
+  .inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .section .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+}
+
+@media (max-width: 380px) {
+  .section .steps { grid-template-columns: minmax(0, 1fr); }
+}

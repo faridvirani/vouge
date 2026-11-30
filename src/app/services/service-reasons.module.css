@@ -1,0 +1,98 @@
+.section {
+  display: grid;
+  width: min(1320px, 100% - 2 * var(--inset, 24px));
+  margin: var(--section-space, 48px) auto 0;
+  margin-block-end: clamp(32px, 5vw, 72px);
+  overflow: hidden;
+  border: 1px solid #eaded7;
+  border-radius: clamp(20px, 3vw, 36px);
+  background: radial-gradient(ellipse at 0% 0%, #ffd9c3, transparent 64%), #fbf4ef;
+  color: #171516;
+}
+
+.copy { padding: clamp(20px, 4vw, 56px); }
+
+.section .copy h2 {
+  max-width: 20ch;
+  font-size: clamp(30px, 3.8vw, 54px);
+  line-height: 1.06;
+  letter-spacing: -.05em;
+}
+
+.section .copy .list {
+  display: grid;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid #ebdcd3;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.list span {
+  display: grid;
+  flex: 0 0 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffe9db;
+  color: #a53212;
+  font-weight: 700;
+}
+
+.photo {
+  position: relative;
+  min-height: 240px;
+  margin: 0 clamp(12px, 1.5vw, 20px) clamp(12px, 1.5vw, 20px);
+  overflow: hidden;
+  border-radius: 18px;
+  background: #211719;
+}
+
+.photo img { object-fit: cover; }
+
+@media (hover: hover) and (pointer: fine) {
+  .photo:hover,
+  .list li:hover {
+    box-shadow: 0 0 18px #e65b2840;
+  }
+
+  .list li:hover { border-color: #e48562; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .photo,
+    .list li { transition: border-color 240ms ease, box-shadow 280ms ease; }
+    .photo img { transition: transform 420ms cubic-bezier(.2, .7, .3, 1); }
+    .photo:hover img { transform: scale(1.06); }
+  }
+}
+
+.action a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 12px;
+  color: #8e2e12;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+@media (min-width: 850px) {
+  .section:has(.photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .photo { margin-top: clamp(12px, 1.5vw, 20px); margin-inline-start: 0; }
+  .section:not(:has(.photo)) .copy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    align-items: start;
+    gap: 0 48px;
+  }
+  .section:not(:has(.photo)) .list { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; }
+}

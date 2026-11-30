@@ -1,0 +1,202 @@
+.section {
+  background: #dadada;
+  color: #101010;
+  padding: max(84px, 5vw) 0 clamp(40px, 5vw, 72px);
+}
+
+.intro {
+  width: min(calc(100% - 40px), 520px);
+  margin: 0 auto clamp(28px, 4vw, 46px);
+  text-align: center;
+}
+
+.label,
+.price {
+  font-family: ui-monospace, monospace;
+}
+
+.label {
+  margin: 0 0 12px;
+}
+
+.label b {
+  color: #ff4800;
+}
+
+.intro h2 {
+  margin: 0 0 16px;
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 600;
+  letter-spacing: -.065em;
+  line-height: 1.04;
+}
+
+.intro p:last-child,
+.card > p {
+  margin: 0;
+  color: #363333;
+  line-height: 1.55;
+}
+
+.layout {
+  display: grid;
+  gap: 22px;
+  width: min(calc(100% - 36px), 1160px);
+  margin-inline: auto;
+}
+
+.gallery,
+.card {
+  border: 8px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px #0002;
+}
+
+.gallery {
+  align-self: start;
+  background: #16161b;
+}
+
+.window {
+  overflow: hidden;
+  border-radius: 3px;
+  aspect-ratio: 2 / 1;
+}
+
+.track img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 10 / 7;
+  height: auto;
+  object-fit: cover;
+}
+
+.plans {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+
+.card {
+  padding: clamp(20px, 3.4vw, 42px);
+  background: repeating-linear-gradient(90deg, transparent 0 70px, #00000009 70px 71px), #e9e8e8;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: #2d1513;
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 600;
+  letter-spacing: -.055em;
+  line-height: 1.1;
+}
+
+.card .price {
+  margin: 18px 0;
+}
+
+.price strong {
+  color: #101010;
+  font-size: clamp(30px, 4vw, 42px);
+  letter-spacing: -.08em;
+  line-height: 1;
+}
+
+.features {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 26px;
+  padding: 0;
+  list-style: none;
+}
+
+.features li {
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+}
+
+.features li::before {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff4800;
+  content: "";
+}
+
+.cta {
+  display: flex;
+  min-height: 44px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: #241610;
+  color: #fff;
+  font-weight: 600;
+}
+
+.cta:focus-visible {
+  outline: 2px solid #a8320a;
+  outline-offset: 4px;
+  box-shadow: 0 0 16px #ff480070;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cta:hover {
+    box-shadow: 0 0 16px #ff480070;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta {
+    transition: box-shadow 220ms ease;
+  }
+}
+
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+
+  .window {
+    aspect-ratio: 5 / 6;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (min-width: 900px) and (min-height: 740px) and (prefers-reduced-motion: no-preference) {
+    .layout {
+      --sticky-top: 105px;
+      view-timeline-name: --pricing;
+      view-timeline-inset: var(--sticky-top) 0;
+    }
+
+    .gallery,
+    .card:not(:last-child) {
+      position: sticky;
+      top: var(--sticky-top);
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card:focus-within {
+      z-index: 2;
+    }
+
+    .track {
+      animation: advance linear both;
+      animation-timeline: --pricing;
+      animation-range: contain;
+    }
+  }
+}
+
+@keyframes advance {
+  to {
+    transform: translateY(-50%);
+  }
+}

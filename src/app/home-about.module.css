@@ -1,0 +1,256 @@
+.section {
+  background: var(--home-section-gray);
+  padding-block: 100px 50px;
+}
+
+.grid {
+  gap: 50px;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  margin-inline-end: 8px;
+  color: #b93314;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(42px, 4vw, 55px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.divider {
+  height: 2px;
+  margin-block: 30px 31px;
+  border: 0;
+  background: #bbb;
+}
+
+.copy,
+.card p,
+.caption {
+  margin: 0;
+  color: #535353;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.copy {
+  max-width: 58ch;
+  font-size: 18px;
+}
+
+.columnTitle {
+  margin: 0 0 21px;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -.045em;
+  line-height: 1.15;
+}
+
+.cards {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 6px;
+  border-radius: 10px;
+  list-style: none;
+  background: #b8b8b8;
+}
+
+.card {
+  border-radius: 10px;
+  background: #fff;
+  padding: 20px 25px;
+}
+
+.card h4 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
+.team {
+  display: none;
+}
+
+.proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-block-start: 28px;
+}
+
+.proofArtwork {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 14px 23px;
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background-image: var(--portrait-sheet);
+  background-size: 200% 200%;
+}
+
+.avatar + .avatar {
+  margin-inline-start: -8px;
+}
+
+.laurel {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 29px;
+}
+
+.laurel[data-mirrored="true"] {
+  inset-inline: auto 0;
+  scale: -1 1;
+}
+
+.laurel i {
+  position: absolute;
+  left: 25px;
+  top: calc(4px + 10px * var(--leaf));
+  width: 8px;
+  height: 4px;
+  border-radius: 85% 0;
+  background: currentColor;
+  translate: calc((var(--leaf) - 3) * (var(--leaf) - 3) * 1.7px - 23px);
+  rotate: calc(22deg * var(--leaf) - 65deg);
+  box-shadow: 5px -4px currentColor;
+}
+
+.rating {
+  margin: 0 0 3px;
+  font-size: 22px;
+  font-weight: 650;
+}
+
+.rating span {
+  color: #b93314;
+  margin-inline-end: 6px;
+}
+
+@media (min-width: 1600px) and (prefers-reduced-motion: no-preference) {
+  .grid[data-team-stack] {
+    width: min(100% - 64px, 1735px);
+    grid-template-columns: minmax(0, 1.39fr) repeat(2, minmax(0, 1fr));
+  }
+
+  .team {
+    display: block;
+  }
+
+  .caption {
+    font-size: 14px;
+  }
+
+  .stack {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.22;
+    margin-block-start: 12px;
+  }
+
+  .slot {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: calc(15.25% * var(--layer));
+    width: 55%;
+  }
+}
+
+@media (max-width: 991px) {
+  .columnTitle {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding-block-start: 124px;
+  }
+
+  .title {
+    font-size: clamp(38px, 9.75vw, 54px);
+  }
+
+  .card h4 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section [data-about-reveal][data-reveal-state="pending"] {
+    opacity: 0;
+  }
+
+  .section [data-about-reveal][data-reveal-state="entered"] {
+    animation: rise 800ms cubic-bezier(.23, 1, .32, 1) var(--reveal-delay, 0ms) both;
+  }
+
+  .card:nth-child(1) { --reveal-delay: 100ms; }
+  .card:nth-child(2) { --reveal-delay: 200ms; }
+  .card:nth-child(3) { --reveal-delay: 300ms; }
+}
+
+@keyframes rise {
+  from { opacity: 0; filter: blur(3px); transform: translateY(30px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+
+.standalone .team {
+  display: block;
+}
+
+.standalone .stack {
+  position: relative;
+  max-width: 420px;
+  aspect-ratio: 1.22;
+  margin-block-start: 12px;
+}
+
+.standalone .slot {
+  position: absolute;
+  inset-block: calc(var(--layer) * 8%) calc((3 - var(--layer)) * 8%);
+  inset-inline-start: calc(var(--layer) * 15%);
+  z-index: calc(4 - var(--layer));
+  width: 55%;
+  border-radius: 8px;
+  background-image: var(--portrait-sheet);
+  background-size: 200% 200%;
+  background-position: var(--crop);
+}
+
+@media (width >= 1200px) {
+  .grid.standalone[data-team-stack] {
+    grid-template-columns: minmax(0, 1.39fr) repeat(2, minmax(0, 1fr));
+    gap: 36px;
+  }
+
+  .standalone .title {
+    font-size: clamp(42px, 3.5vw, 55px);
+  }
+
+  .standalone .card {
+    padding: 16px 20px;
+  }
+}

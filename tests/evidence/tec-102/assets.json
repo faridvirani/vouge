@@ -1,0 +1,1656 @@
+[
+  {
+    "url": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcCm3FwrK3iLTcvnUwQT9g.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcCo3FwrK3iLTcviYwY.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi_webp/FvSn_2LtFNg/sddefault.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      640,
+      480
+    ],
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi/3j_f1uvi4Pc/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARhyIEooIzAP&rs=AOn4CLCexwxj0JGDlggS5EICwfaJGsTb9Q",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "native": [
+      120,
+      90
+    ],
+    "sections": [],
+    "widths": [
+      768
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi/ea6Hd25PobQ/sddefault.jpg",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "native": [
+      640,
+      480
+    ],
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://i.ytimg.com/vi/XI5HoAj7ELM/default.jpg",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "native": [
+      120,
+      90
+    ],
+    "sections": [],
+    "widths": [
+      1440
+    ]
+  },
+  {
+    "url": "https://s.w.org/images/core/emoji/17.0.2/svg/1f30d.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      150,
+      150
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://s.w.org/images/core/emoji/17.0.2/svg/1f440.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      150,
+      150
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://s.w.org/images/core/emoji/17.0.2/svg/1f680.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      150,
+      150
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://s.w.org/images/core/emoji/17.0.2/svg/26a1.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      150,
+      150
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://s.w.org/images/core/emoji/17.0.2/svg/2728.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      150,
+      150
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/plugins/avista-core/assets/fonts/fa-brands-400.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/plugins/avista-core/assets/fonts/fa-solid-900.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/plugins/avista-core/assets/fonts/flaticon_avista.woff2?c7a9a911610dbae7d73afccff70dec70",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/plugins/avista-core/assets/img/placeholder.png",
+    "type": "image",
+    "contentType": "image/png",
+    "native": [
+      300,
+      300
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/themes/avista/assets/fonts/fa-brands-400.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/themes/avista/assets/fonts/fa-solid-900.woff2",
+    "type": "font",
+    "contentType": "font/woff2",
+    "native": null,
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/a1-shape-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      54,
+      84
+    ],
+    "sections": [
+      "as-about-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/a1-shape-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      54,
+      84
+    ],
+    "sections": [
+      "as-about-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-about-1-area",
+      "as-features-1-area",
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-about-1-area",
+      "as-features-1-area",
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-about-1-area",
+      "as-features-1-area",
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-about-1-area",
+      "as-features-1-area",
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-5.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/author-7.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      200,
+      200
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/b1-illus-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      525,
+      471
+    ],
+    "sections": [
+      "as-blog-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/b1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      381,
+      303
+    ],
+    "sections": [
+      "as-blog-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/b1-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      381,
+      303
+    ],
+    "sections": [
+      "as-blog-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta1-hand-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      885,
+      468
+    ],
+    "sections": [
+      "as-cta-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta1-hand-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      853,
+      544
+    ],
+    "sections": [
+      "as-cta-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      309,
+      207
+    ],
+    "sections": [
+      "as-cta-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta1-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      260,
+      174
+    ],
+    "sections": [
+      "as-cta-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta2-mockup.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      211,
+      312
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta2-ss-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      185,
+      285
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta2-ss-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      185,
+      285
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/cta2-ss-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      185,
+      285
+    ],
+    "sections": [
+      "as-cta-2-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/f1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      889,
+      593
+    ],
+    "sections": [
+      "as-features-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/f1-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      144,
+      150
+    ],
+    "sections": [
+      "as-features-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/f1-img-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      186,
+      195
+    ],
+    "sections": [
+      "as-features-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/f1-img-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      593,
+      580
+    ],
+    "sections": [
+      "as-features-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/faqs1-clr.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      434,
+      430
+    ],
+    "sections": [
+      "as-faqs-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/faqs1-illus-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      210,
+      326
+    ],
+    "sections": [
+      "as-faqs-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/faqs1-illus-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      210,
+      326
+    ],
+    "sections": [
+      "as-faqs-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/fevicon-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      32,
+      32
+    ],
+    "sections": [
+      "header/overlay"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/h1-active-bg.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      384,
+      46
+    ],
+    "sections": [
+      "as-hero-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/h1-bg-noise-1.gif",
+    "type": "image",
+    "contentType": "image/gif",
+    "native": [
+      320,
+      240
+    ],
+    "sections": [
+      "as-hero-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/h1-favicon-shape.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      134,
+      46
+    ],
+    "sections": [
+      "header/overlay"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/h1-man.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1997,
+      2260
+    ],
+    "sections": [
+      "as-hero-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/logo-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      327,
+      82
+    ],
+    "sections": [
+      "as-blog-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-arrow.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      57,
+      72
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-card-shape.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      492,
+      548
+    ],
+    "sections": [
+      "as-price-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-circle-text.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      167,
+      167
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-cloud-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      305,
+      223
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-cloud.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      421,
+      307
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-illus-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      55,
+      55
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      671,
+      393
+    ],
+    "sections": [
+      "header/overlay",
+      "as-portfolio-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      545,
+      312
+    ],
+    "sections": [
+      "header/overlay",
+      "as-portfolio-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-img-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      461,
+      301
+    ],
+    "sections": [
+      "header/overlay",
+      "as-portfolio-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-img-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      670,
+      390
+    ],
+    "sections": [
+      "header/overlay",
+      "as-portfolio-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      190,
+      34
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      187,
+      37
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      205,
+      38
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      190,
+      34
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-5.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      190,
+      33
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-logo-6.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      190,
+      34
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-rocket.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      191,
+      354
+    ],
+    "sections": [
+      "as-partner-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-ss-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      502,
+      377
+    ],
+    "sections": [
+      "as-price-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-ss-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      752,
+      532
+    ],
+    "sections": [
+      "as-price-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/p1-ss-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      470,
+      444
+    ],
+    "sections": [
+      "as-price-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/right-up.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      39,
+      39
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-card-shape-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      492,
+      548
+    ],
+    "sections": [
+      "as-process-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      94,
+      94
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-logo-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      50,
+      50
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-logo-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      51,
+      51
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-logo-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      49,
+      49
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/s1-logo-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      50,
+      50
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/star-icon.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      20,
+      20
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/star.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      22,
+      22
+    ],
+    "sections": [
+      "as-marquee-text-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      486,
+      728
+    ],
+    "sections": [
+      "as-team-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      632,
+      948
+    ],
+    "sections": [
+      "as-team-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-img-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      414,
+      606
+    ],
+    "sections": [
+      "as-team-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-img-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      414,
+      606
+    ],
+    "sections": [
+      "as-team-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-logo-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      118,
+      33
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-logo-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      64,
+      49
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-logo-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      72,
+      36
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-logo-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      117,
+      31
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/10/t1-marquee-shape.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1404,
+      38
+    ],
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/f1-bg-img.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1920,
+      629
+    ],
+    "sections": [
+      "as-footer-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/fevicon-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      32,
+      32
+    ],
+    "sections": [],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/logo-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      327,
+      82
+    ],
+    "sections": [
+      "header/overlay"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/logo-5.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "native": [
+      534,
+      129
+    ],
+    "sections": [
+      "as-footer-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/s1-card-img-1.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      986,
+      270
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/s1-card-img-2.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1000,
+      667
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/s1-card-img-3.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1000,
+      667
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://themexriver.com/wp/avista/wp-content/uploads/2025/11/s1-card-img-4.webp",
+    "type": "image",
+    "contentType": "image/webp",
+    "native": [
+      1000,
+      667
+    ],
+    "sections": [
+      "as-services-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://yt3.ggpht.com/KkfvmvKtbuUdqhLEu2-TrdTKQcYMLLx2nBrhX8rpFPH4IAY3RVOJPISrbnt1nMk6ijB_gBc69-k=s88-c-k-c0x00ffffff-no-rj",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "native": [
+      88,
+      88
+    ],
+    "sections": [],
+    "widths": [
+      1440
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/embed/ea6Hd25PobQ?autoplay=1&mute=1&loop=1",
+    "type": "embedded video",
+    "contentType": "text/html",
+    "native": null,
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/embed/FvSn_2LtFNg?autoplay=1&mute=1&loop=1",
+    "type": "embedded video",
+    "contentType": "text/html",
+    "native": null,
+    "sections": [
+      "as-testimonial-1-area"
+    ],
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  }
+]

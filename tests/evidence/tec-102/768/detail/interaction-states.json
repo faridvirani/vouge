@@ -1,0 +1,111 @@
+{
+  "touch-menu-open": {
+    "scrollY": 0,
+    "selector": ".wa-offcanvas-area",
+    "box": {
+      "x": 318,
+      "y": 0,
+      "width": 450,
+      "height": 1024,
+      "top": 0,
+      "right": 768,
+      "bottom": 1024,
+      "left": 318
+    },
+    "style": {
+      "color": "rgb(0, 0, 0)",
+      "background": "rgb(255, 255, 255) none repeat scroll 0% 0% / auto padding-box border-box",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "transition": "transform 0.5s ease-in-out, opacity 0.2s ease-in-out",
+      "position": "fixed",
+      "zIndex": "9",
+      "objectPosition": "50% 50%"
+    }
+  },
+  "servicesMenu": {
+    "href": "#services",
+    "hasSubmenu": false
+  },
+  "services-anchor": {
+    "scrollY": 4984,
+    "selector": "#services",
+    "box": {
+      "x": 0,
+      "y": 48.328125,
+      "width": 768,
+      "height": 1348.546875,
+      "top": 48.328125,
+      "right": 768,
+      "bottom": 1396.875,
+      "left": 0
+    },
+    "style": {
+      "color": "rgb(0, 0, 0)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "transform": "none",
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "transition": "background 0.3s, border 0.3s, box-shadow 0.3s, transform 0.4s",
+      "position": "relative",
+      "zIndex": "auto",
+      "objectPosition": "50% 50%"
+    }
+  },
+  "faqExpanded": "false",
+  "faq-verified": {
+    "scrollY": 16067,
+    "selector": ".as-faqs-1-area button[aria-expanded=\"true\"]",
+    "box": {
+      "x": 47,
+      "y": 826.40625,
+      "width": 674,
+      "height": 91,
+      "top": 826.40625,
+      "right": 721,
+      "bottom": 917.40625,
+      "left": 47
+    },
+    "style": {
+      "color": "rgb(255, 255, 255)",
+      "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "transform": "none",
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "transition": "0.2s",
+      "position": "static",
+      "zIndex": "auto",
+      "objectPosition": "50% 50%"
+    }
+  },
+  "service-card-rest": {
+    "scrollY": 5279,
+    "selector": ".as-services-1-item",
+    "box": {
+      "x": 36,
+      "y": 139.5625,
+      "width": 696,
+      "height": 194.078125,
+      "top": 139.5625,
+      "right": 732,
+      "bottom": 333.640625,
+      "left": 36
+    },
+    "style": {
+      "color": "rgb(0, 0, 0)",
+      "background": "rgb(238, 238, 238) none repeat scroll 0% 0% / auto padding-box border-box",
+      "transform": "none",
+      "opacity": "1",
+      "filter": "none",
+      "backdropFilter": "none",
+      "transition": "all",
+      "position": "static",
+      "zIndex": "auto",
+      "objectPosition": "50% 50%"
+    }
+  }
+}

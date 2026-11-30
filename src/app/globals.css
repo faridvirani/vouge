@@ -1,0 +1,124 @@
+:root {
+  color: #0a0a0a;
+  background: #fff;
+}
+
+html {
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #0a0a0a;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 11;
+  padding: 12px;
+  background: #fff;
+  transform: translateY(calc(-100% - 12px));
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.page-heading {
+  width: min(100% - 32px, 1320px);
+  margin: 48px auto;
+}
+
+.service-link {
+  text-decoration: underline;
+}
+
+/* Shared by the homepage panel and the overlapping homepage header. */
+:root {
+  --home-section-gray: #d9d9d9;
+  --hero-gutter: clamp(4px, .8vw, 12px);
+  --hero-grid-max: 1296px;
+  --hero-grid-padding: 32px;
+  --hero-grid-width: min(var(--hero-grid-max), 100% - 2 * var(--hero-grid-padding));
+}
+
+@media (max-width: 620px) {
+  :root {
+    --hero-grid-padding: 12px;
+  }
+}
+
+/* The hero and its header share an inset independently of later sections. */
+@media (width > 1440px) {
+  body:has([data-hero-grid]) {
+    --hero-composition-max: clamp(1296px, calc(1296px + (100vw - 1440px) * .717), 1640px);
+    --hero-composition-offset: clamp(0px, calc((100vw - 1440px) * .1), 48px);
+  }
+}
+
+[data-arrow-button] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+[data-arrow-button]::before {
+  content: "";
+  position: absolute;
+  inset: var(--arrow-face-inset, 2px);
+  z-index: -1;
+  border-radius: calc(var(--arrow-radius, 8px) - 2px);
+  background: var(--arrow-face, #fff);
+  transform: translateX(calc(100% + 2px));
+  transition: transform 300ms ease;
+  pointer-events: none;
+}
+
+[data-arrow-button] [data-arrow-tile] {
+  flex: none;
+  transition: color 300ms ease;
+}
+
+[data-arrow-button]:not(:disabled):focus-visible,
+[data-arrow-button]:not(:disabled):active {
+  color: #101010;
+}
+
+[data-arrow-button]:not(:disabled):is(:focus-visible, :active)::before {
+  transform: translateX(0);
+}
+
+[data-arrow-button]:not(:disabled):is(:focus-visible, :active) [data-arrow-tile] {
+  color: #c33900;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-arrow-button]:not(:disabled):hover { color: #101010; }
+  [data-arrow-button]:not(:disabled):hover::before { transform: translateX(0); }
+  [data-arrow-button]:not(:disabled):hover [data-arrow-tile] { color: #c33900; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-arrow-button]::before,
+  [data-arrow-button] [data-arrow-tile] { transition: none; }
+}

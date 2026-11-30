@@ -1,0 +1,10 @@
+@import "tailwindcss/utilities.css" source(none);
+@source "./home-hero.tsx";
+@source "./home-about.tsx";
+@source "./home-team.tsx";
+@source "./home-features.tsx";
+@source "./home-partners.tsx";
+@source "./site-header.tsx";
+
+@source "./contact/contact-section.tsx";
+@source "./services/page.tsx";

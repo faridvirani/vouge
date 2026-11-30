@@ -1,0 +1,49 @@
+.page {
+  display: grid;
+  min-height: min(68vh, 620px);
+  place-items: center;
+  padding: 48px 24px;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at 75% 45%, rgb(255 72 0 / 24%), transparent 38%),
+    #170f16;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 5vw, 64px);
+  width: min(100%, 920px);
+}
+
+.mark {
+  display: grid;
+  width: clamp(96px, 16vw, 180px);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 24%);
+  border-radius: 28%;
+  background: rgb(255 255 255 / 8%);
+}
+
+.mark img {
+  width: 72%;
+  height: 72%;
+  object-fit: contain;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+
+@media (max-width: 560px) {
+  .content {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+}

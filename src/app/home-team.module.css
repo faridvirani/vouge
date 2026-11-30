@@ -1,0 +1,209 @@
+.section {
+  background: var(--home-section-gray);
+  padding-block: 30px 0;
+}
+
+.header {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.label {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.label span {
+  margin-inline-end: 8px;
+  color: #b93314;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(40px, 4.5vw, 64px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+
+.word,
+.letter {
+  display: inline-block;
+}
+
+.note {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #535353;
+}
+
+.grid {
+  width: var(--hero-grid-width);
+  gap: 20px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  min-width: 0;
+}
+
+.card {
+  position: relative;
+  height: clamp(410px, 38vw, 510px);
+  border: 6px solid transparent;
+  border-radius: 14px;
+}
+
+.portrait {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #b8b8b8;
+  container-type: size;
+}
+
+.portrait::before {
+  position: absolute;
+  width: max(100cqw, 100cqh);
+  height: max(100cqw, 100cqh);
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  background: var(--portrait-sheet) var(--crop) / 200% 200%;
+  content: "";
+}
+
+.details {
+  position: absolute;
+  inset: auto 0 0;
+  border-radius: 0 0 8px 8px;
+  padding: 56px 18px 20px;
+  isolation: isolate;
+  color: #fff;
+  background: linear-gradient(transparent, rgb(20 20 20 / .90) 58%, #141414);
+}
+
+.details h3,
+.details p {
+  margin: 0;
+}
+
+.details h3 {
+  font-size: 22px;
+  letter-spacing: -.025em;
+}
+
+.details p {
+  margin-block-start: 3px;
+  font-size: 15px;
+}
+
+.card:is(:focus-visible, [data-team-active]) {
+  border-color: #fff;
+  --active-details: 1;
+}
+
+.card:focus-visible {
+  outline: 3px solid #78301a;
+  outline-offset: 2px;
+}
+
+.details::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(150deg, #ff692a, #a32910 72%);
+  clip-path: polygon(50% 6%, 100% 78%, 100% 100%, 0 100%, 0 78%);
+  opacity: var(--active-details, 0);
+}
+
+.card:is(:focus-visible, [data-team-active]) .details {
+  text-align: center;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .grid:not([data-team-touch]) .card:hover {
+    border-color: #fff;
+    --active-details: 1;
+  }
+
+  .grid:not([data-team-touch]) .card:hover .details {
+    text-align: center;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .grid:not([data-team-touch]) .card:not(:hover, :focus-visible) .details {
+      opacity: 0;
+    }
+  }
+}
+
+@media (min-width: 1600px) {
+  .grid {
+    width: min(100% - 64px, 1735px);
+    margin-inline: auto;
+  }
+
+  .card {
+    height: 600px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card,
+  .details {
+    transition: border-color .5s cubic-bezier(.23, 1, .32, 1), opacity .5s cubic-bezier(.23, 1, .32, 1);
+  }
+
+  .title[data-team-reveal="pending"] .letter {
+    opacity: 0;
+  }
+
+  .title[data-team-reveal="entered"] .letter {
+    animation: letter-in .9s cubic-bezier(.165, .84, .44, 1) calc(var(--distance) * 50ms) both;
+  }
+
+  @media (max-width: 768px) {
+    .title[data-team-reveal="entered"] .letter {
+      animation-duration: .3s;
+    }
+  }
+}
+
+@media (min-width: 1600px) and (prefers-reduced-motion: no-preference) {
+  .card[data-member-moving]:not(:focus-within) {
+    z-index: var(--travel-layer);
+    border-color: transparent;
+  }
+
+  .card[data-member-moving]:not(:focus-within) .portrait {
+    width: var(--travel-width);
+    height: var(--travel-height);
+    translate: var(--travel-x) var(--travel-y);
+    pointer-events: none;
+  }
+
+  .card[data-member-moving]:not(:focus-within) .details {
+    opacity: var(--travel-details);
+    transition: none;
+  }
+}
+
+@keyframes letter-in {
+  from {
+    opacity: 0;
+    transform: perspective(350px) rotateX(-80deg);
+  }
+}
