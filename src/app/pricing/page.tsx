@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import hero from "../about/about.module.css";
 import ContactSection from "../contact/contact-section";
+import { ServiceConsultation } from "../services/service-sections";
 import { pageMetadata } from "../site";
 
 export const metadata = pageMetadata("Pricing", "/pricing", "Pricing at Vouge Web Design.");
@@ -27,7 +28,11 @@ export default async function PricingPage() {
           </nav>
         </div>
       </section>
-      {HomePricing && <HomePricing />}
+      {HomePricing ? <HomePricing /> : (
+        <ServiceConsultation id="pricing-quote" title="Custom project pricing"
+          description="Pricing depends on the scope of your project. Tell us what you need to discuss a custom quote."
+          href="#contact-full-name" />
+      )}
       <ContactSection heading="h2" compact />
     </>
   );
